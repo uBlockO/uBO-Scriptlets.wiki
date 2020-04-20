@@ -1,6 +1,6 @@
 ### ro.js
 
-Description: _**Sets property to read-only.**_
+Description: _**Sets property to read-only with a custom value.**_
 
 Example: **example.com##+js(ro, canAds, true)**
 
