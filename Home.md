@@ -1,1 +1,1 @@
-Welcome to the uBO-Scriptlets wiki!
+**[Scriptlets CheatSheet](https://github.com/uBlock-user/uBO-Scriptlets/wiki/Scriptlets-Cheatsheet)**
